@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>AI Study Planner</h1>
+    <p>Generate a smart study timetable in seconds</p>
+
+    <input id="subjects" placeholder="Enter subjects: DAA, OS, DBMS">
+    <input id="days" type="number" placeholder="Number of days">
+    <input id="hours" type="number" placeholder="Hours per day">
+
+    <button onclick="generatePlan()">Generate Plan</button>
+
+    <div class="timer-circle">
+      <h2 id="timer">25:00</h2>
+    </div>
+
+    <button onclick="startTimer()">▶ Start</button>
+    <button onclick="stopTimer()">⏸ Stop</button>
+    <button onclick="resetTimer()">🔄 Reset</button>
+
+    <progress id="progressBar" value="0" max="100"></progress>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
